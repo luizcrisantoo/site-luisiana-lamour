@@ -1,0 +1,9 @@
+/* Paleta dourado e caramelo (sem paleta própria pública) */
+:root {
+  --brand: #7a5a2e; --brand-strong: #654a26; --brand-deep: #4e391d; --gold: #f5e8d3; --accent: #cfa864; --wine: #2a1f10; --wine-deep: #1c150a;
+  --bg-1: #fcfaf7; --bg-2: #f7f1e8; --bg-3: #ede3d3; --bg-4: #654a26; --bg-5: #54401f; --bg-6: #4e391d; --bg-7: #352814;
+  --text: #2b241b; --text-muted: #5f564a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #ecdfca; --line: #efe8dc;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
